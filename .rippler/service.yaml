@@ -1,0 +1,3 @@
+service: reporting-service
+dependencies:
+  - billing-service
